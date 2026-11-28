@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-11-27T21:43:46.055070+00:00",
-  "scheduled_date_kst": "2026-11-28",
+  "updated_at": "2026-11-28T21:30:50.033185+00:00",
+  "scheduled_date_kst": "2026-11-29",
   "items": [
+    {
+      "title": "How a Cold War Peptide Landed on the F.D.A.’s Agenda",
+      "url": "https://www.nytimes.com/2026/11/28/science/epitalon-peptide-soviet-history.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-11-28T16:05:15+00:00"
+    },
+    {
+      "title": "California Cities Are Adding Extra Insurance Against El Niño",
+      "url": "https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-11-28T15:50:40+00:00"
+    },
+    {
+      "title": "A.I. Has Upended Math. Is Physics Next?",
+      "url": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-11-28T14:57:48+00:00"
+    },
     {
       "title": "Homo Erectus Lived in Rainforests, Upending Ideas About Their Adaptability",
       "url": "https://www.nytimes.com/2026/11/27/science/homo-erectus-early-humans-china-rainforests.html",
@@ -31,24 +49,6 @@
       "url": "https://www.nytimes.com/2026/11/25/science/hera-nasa-photos-dart-asteroid.html",
       "source": "The New York Times · Science",
       "published_at": "2026-11-25T17:30:07+00:00"
-    },
-    {
-      "title": "Bizarre Material May Herald the Future of Computer Chips",
-      "url": "https://www.nytimes.com/2026/11/25/science/chips-wires-copper-niobium.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-11-25T16:00:05+00:00"
-    },
-    {
-      "title": "Iowa’s Toxic Explosion",
-      "url": "https://www.nytimes.com/2026/11/24/climate/iowas-toxic-explosion.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-11-24T20:11:35+00:00"
-    },
-    {
-      "title": "This Danish Man Was a Rare Witness to the Agricultural Revolution",
-      "url": "https://www.nytimes.com/2026/11/24/science/rodhals-man-neolithic-farming-witness.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-11-24T17:31:15+00:00"
     }
   ]
 }
