@@ -1,18 +1,36 @@
 {
-  "updated_at": "2026-12-04T21:39:55.663869+00:00",
-  "scheduled_date_kst": "2026-12-05",
+  "updated_at": "2026-12-05T21:34:29.850474+00:00",
+  "scheduled_date_kst": "2026-12-06",
   "items": [
     {
-      "title": "Scientists Revive ‘Lost’ Glass Recipe From China’s Forbidden City",
-      "url": "https://www.nytimes.com/2026/12/04/science/lost-glass-recipe-ancient-china.html",
+      "title": "He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame",
+      "url": "https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html",
       "source": "The New York Times · Science",
-      "published_at": "2026-12-04T20:19:58+00:00"
+      "published_at": "2026-12-05T19:30:03+00:00"
+    },
+    {
+      "title": "Chris Adrian, Writer and Doctor Attuned to Others’ Pain, Has Died at 56",
+      "url": "https://www.nytimes.com/2026/12/04/science/chris-adrian-dead.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-05T02:39:39+00:00"
+    },
+    {
+      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+      "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-05T01:27:50+00:00"
     },
     {
       "title": "Gaia Telescope May Have Found the Debated Planet Proxima c",
       "url": "https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html",
       "source": "The New York Times · Science",
-      "published_at": "2026-12-04T18:51:33+00:00"
+      "published_at": "2026-12-05T00:29:40+00:00"
+    },
+    {
+      "title": "Scientists Revive ‘Lost’ Glass Recipe From China’s Forbidden City",
+      "url": "https://www.nytimes.com/2026/12/04/science/lost-glass-recipe-ancient-china.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-04T20:19:59+00:00"
     },
     {
       "title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
@@ -27,28 +45,10 @@
       "published_at": "2026-12-04T14:31:38+00:00"
     },
     {
-      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
-      "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-04T10:02:55+00:00"
-    },
-    {
       "title": "Trump Signs Permitting Bill That Could Curb His Attacks on Wind and Solar",
       "url": "https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html",
       "source": "The New York Times · Science",
       "published_at": "2026-12-03T22:11:33+00:00"
-    },
-    {
-      "title": "NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook",
-      "url": "https://www.nytimes.com/2026/12/03/science/space/nasa-contractor-stolen-lunar-rover-wheel.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-03T22:06:18+00:00"
-    },
-    {
-      "title": "‘Paradoxical’ Clue Helps Unravel the Cruel Biology of Early Alzheimer’s",
-      "url": "https://www.nytimes.com/2026/12/01/science/early-onset-alzheimers-tau-spread.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-03T19:43:16+00:00"
     }
   ]
 }
