@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-05T21:34:29.850474+00:00",
-  "scheduled_date_kst": "2026-12-06",
+  "updated_at": "2026-12-06T21:35:07.194032+00:00",
+  "scheduled_date_kst": "2026-12-07",
   "items": [
+    {
+      "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+      "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-06T16:46:39+00:00"
+    },
+    {
+      "title": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
+      "url": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-06T16:24:50+00:00"
+    },
+    {
+      "title": "Like Humans, These Wasps Can Recognize Faces",
+      "url": "https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-06T10:01:55+00:00"
+    },
     {
       "title": "He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame",
       "url": "https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html",
@@ -31,24 +49,6 @@
       "url": "https://www.nytimes.com/2026/12/04/science/lost-glass-recipe-ancient-china.html",
       "source": "The New York Times · Science",
       "published_at": "2026-12-04T20:19:59+00:00"
-    },
-    {
-      "title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
-      "url": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-04T17:26:04+00:00"
-    },
-    {
-      "title": "A Tragic Death Raises Questions About Gene Therapy for Brain Diseases",
-      "url": "https://www.nytimes.com/2026/12/04/science/brain-gene-therapy-death.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-04T14:31:38+00:00"
-    },
-    {
-      "title": "Trump Signs Permitting Bill That Could Curb His Attacks on Wind and Solar",
-      "url": "https://www.nytimes.com/2026/12/03/climate/trump-sign-baaja-clean-energy.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-03T22:11:33+00:00"
     }
   ]
 }
