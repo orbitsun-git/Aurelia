@@ -1,12 +1,42 @@
 {
-  "updated_at": "2026-12-06T21:35:07.194032+00:00",
-  "scheduled_date_kst": "2026-12-07",
+  "updated_at": "2026-12-07T21:46:22.442645+00:00",
+  "scheduled_date_kst": "2026-12-08",
   "items": [
+    {
+      "title": "Like Humans, These Wasps Can Recognize Faces",
+      "url": "https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-07T21:15:33+00:00"
+    },
+    {
+      "title": "NASA’s Roman Telescope Delivers Its Jaw-Dropping First Images",
+      "url": "https://www.nytimes.com/2026/12/07/science/nasa-roman-telescope-first-images.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-07T21:10:06+00:00"
+    },
+    {
+      "title": "‘Galileo’ Review: Frontman of the Universe, Heretic, or Both?",
+      "url": "https://www.nytimes.com/2026/12/06/theater/galileo-review-raul-esparza.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-07T11:49:29+00:00"
+    },
+    {
+      "title": "Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline",
+      "url": "https://www.nytimes.com/2026/12/07/science/psychedelic-drugs-hotline-fireside.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-07T10:00:58+00:00"
+    },
+    {
+      "title": "Is There Life Beyond Earth?",
+      "url": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-07T10:00:17+00:00"
+    },
     {
       "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
       "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
       "source": "The New York Times · Science",
-      "published_at": "2026-12-06T16:46:39+00:00"
+      "published_at": "2026-12-06T16:46:40+00:00"
     },
     {
       "title": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
@@ -15,40 +45,10 @@
       "published_at": "2026-12-06T16:24:50+00:00"
     },
     {
-      "title": "Like Humans, These Wasps Can Recognize Faces",
-      "url": "https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-06T10:01:55+00:00"
-    },
-    {
       "title": "He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame",
       "url": "https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html",
       "source": "The New York Times · Science",
       "published_at": "2026-12-05T19:30:03+00:00"
-    },
-    {
-      "title": "Chris Adrian, Writer and Doctor Attuned to Others’ Pain, Has Died at 56",
-      "url": "https://www.nytimes.com/2026/12/04/science/chris-adrian-dead.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-05T02:39:39+00:00"
-    },
-    {
-      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
-      "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-05T01:27:50+00:00"
-    },
-    {
-      "title": "Gaia Telescope May Have Found the Debated Planet Proxima c",
-      "url": "https://www.nytimes.com/2026/12/04/science/gaia-data-proxima-c.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-05T00:29:40+00:00"
-    },
-    {
-      "title": "Scientists Revive ‘Lost’ Glass Recipe From China’s Forbidden City",
-      "url": "https://www.nytimes.com/2026/12/04/science/lost-glass-recipe-ancient-china.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-04T20:19:59+00:00"
     }
   ]
 }
