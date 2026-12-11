@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-10T09:06:54.627011+00:00",
-  "scheduled_date_kst": "2026-12-10",
+  "updated_at": "2026-12-11T10:42:29.379348+00:00",
+  "scheduled_date_kst": "2026-12-11",
   "items": [
+    {
+      "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
+      "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-11T10:01:50+00:00"
+    },
+    {
+      "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
+      "url": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-10T22:22:20+00:00"
+    },
+    {
+      "title": "Can Parkinson’s Be Stopped When It First Starts?",
+      "url": "https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clinical-trial.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-10T21:49:53+00:00"
+    },
+    {
+      "title": "More Than 6,000 Newfound Objects Are Cruising Through the Solar System",
+      "url": "https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-10T19:10:51+00:00"
+    },
+    {
+      "title": "Solar Savings May Vanish for Many Californians Amid New Tax Hit",
+      "url": "https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-10T17:36:49+00:00"
+    },
+    {
+      "title": "Saudi Arabian Sands Yield Ancient Chemical-Coated Weapons",
+      "url": "https://www.nytimes.com/2026/12/10/science/oldest-poisoned-weapons-saudi-arabia.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-10T10:01:58+00:00"
+    },
     {
       "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
       "url": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
@@ -13,42 +49,6 @@
       "url": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
       "source": "The New York Times · Science",
       "published_at": "2026-12-10T03:00:29+00:00"
-    },
-    {
-      "title": "An Explosion Rocked Its Launchpad. Blue Origin Still Expects a Busy Year Ahead.",
-      "url": "https://www.nytimes.com/2026/12/09/science/blue-origin-launchpad-rebuild.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-09T22:59:23+00:00"
-    },
-    {
-      "title": "Can We Trust Medical Research? Kay Dickersin Resolved to Find Out.",
-      "url": "https://www.nytimes.com/2026/12/09/health/kay-dickersin-dead.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-09T22:31:01+00:00"
-    },
-    {
-      "title": "Like Humans, These Wasps Can Recognize Faces",
-      "url": "https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-09T22:16:40+00:00"
-    },
-    {
-      "title": "Severe Cannabis Side Effects Are Afflicting More Teens, and Treatment Is Scarce",
-      "url": "https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-09T16:55:01+00:00"
-    },
-    {
-      "title": "How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop",
-      "url": "https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-09T16:00:05+00:00"
-    },
-    {
-      "title": "There Were More Types of Velociraptors Than We Previously Thought",
-      "url": "https://www.nytimes.com/2026/12/09/science/velociraptors-new-species.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-09T14:40:18+00:00"
     }
   ]
 }
