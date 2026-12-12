@@ -1,12 +1,30 @@
 {
-  "updated_at": "2026-12-11T10:42:29.379348+00:00",
-  "scheduled_date_kst": "2026-12-11",
+  "updated_at": "2026-12-12T10:49:05.244914+00:00",
+  "scheduled_date_kst": "2026-12-12",
   "items": [
+    {
+      "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-12T10:01:33+00:00"
+    },
+    {
+      "title": "This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists",
+      "url": "https://www.nytimes.com/2026/12/12/science/space/closest-triple-star-system.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-12T10:00:55+00:00"
+    },
+    {
+      "title": "N.I.H. Slowed Grant Funding While Hunting for Words Like ‘Gender’",
+      "url": "https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-12T02:12:08+00:00"
+    },
     {
       "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
       "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
       "source": "The New York Times · Science",
-      "published_at": "2026-12-11T10:01:50+00:00"
+      "published_at": "2026-12-11T23:01:38+00:00"
     },
     {
       "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
@@ -31,24 +49,6 @@
       "url": "https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html",
       "source": "The New York Times · Science",
       "published_at": "2026-12-10T17:36:49+00:00"
-    },
-    {
-      "title": "Saudi Arabian Sands Yield Ancient Chemical-Coated Weapons",
-      "url": "https://www.nytimes.com/2026/12/10/science/oldest-poisoned-weapons-saudi-arabia.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-10T10:01:58+00:00"
-    },
-    {
-      "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
-      "url": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-10T05:01:07+00:00"
-    },
-    {
-      "title": "Global Warming Surpassed a Grim Marker in November",
-      "url": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-10T03:00:29+00:00"
     }
   ]
 }
