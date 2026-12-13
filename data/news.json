@@ -1,10 +1,16 @@
 {
-  "updated_at": "2026-12-12T10:49:05.244914+00:00",
-  "scheduled_date_kst": "2026-12-12",
+  "updated_at": "2026-12-13T08:56:23.038332+00:00",
+  "scheduled_date_kst": "2026-12-13",
   "items": [
     {
+      "title": "The Geminids Will Peak Tonight. Here’s How to See Them.",
+      "url": "https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-13T05:01:05+00:00"
+    },
+    {
       "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
-      "url": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
       "source": "The New York Times · Science",
       "published_at": "2026-12-12T10:01:33+00:00"
     },
@@ -18,13 +24,13 @@
       "title": "N.I.H. Slowed Grant Funding While Hunting for Words Like ‘Gender’",
       "url": "https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html",
       "source": "The New York Times · Science",
-      "published_at": "2026-12-12T02:12:08+00:00"
+      "published_at": "2026-12-12T02:12:09+00:00"
     },
     {
       "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
       "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
       "source": "The New York Times · Science",
-      "published_at": "2026-12-11T23:01:38+00:00"
+      "published_at": "2026-12-11T23:01:39+00:00"
     },
     {
       "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
@@ -43,12 +49,6 @@
       "url": "https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html",
       "source": "The New York Times · Science",
       "published_at": "2026-12-10T19:10:51+00:00"
-    },
-    {
-      "title": "Solar Savings May Vanish for Many Californians Amid New Tax Hit",
-      "url": "https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-10T17:36:49+00:00"
     }
   ]
 }
