@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-13T08:56:23.038332+00:00",
-  "scheduled_date_kst": "2026-12-13",
+  "updated_at": "2026-12-14T09:14:16.154925+00:00",
+  "scheduled_date_kst": "2026-12-14",
   "items": [
+    {
+      "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
+      "url": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-13T14:56:18+00:00"
+    },
+    {
+      "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+      "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-13T10:01:00+00:00"
+    },
+    {
+      "title": "Moon Joy: What Captivated the Artemis II Astronauts",
+      "url": "https://www.nytimes.com/2026/12/13/science/artemis-ii-moon-science-results.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-13T10:00:04+00:00"
+    },
     {
       "title": "The Geminids Will Peak Tonight. Here’s How to See Them.",
       "url": "https://www.nytimes.com/2026/12/13/science/geminids-meteor-shower-peak.html",
@@ -18,7 +36,7 @@
       "title": "This Triple-Star System Is So Odd That Astronomers Are Surprised It Exists",
       "url": "https://www.nytimes.com/2026/12/12/science/space/closest-triple-star-system.html",
       "source": "The New York Times · Science",
-      "published_at": "2026-12-12T10:00:55+00:00"
+      "published_at": "2026-12-12T10:00:56+00:00"
     },
     {
       "title": "N.I.H. Slowed Grant Funding While Hunting for Words Like ‘Gender’",
@@ -31,24 +49,6 @@
       "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
       "source": "The New York Times · Science",
       "published_at": "2026-12-11T23:01:39+00:00"
-    },
-    {
-      "title": "Texas Moves to Allow the Release of Treated Fracking Wastewater Into Rivers",
-      "url": "https://www.nytimes.com/2026/12/10/climate/texas-fracking-wastewater-rivers.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-10T22:22:20+00:00"
-    },
-    {
-      "title": "Can Parkinson’s Be Stopped When It First Starts?",
-      "url": "https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clinical-trial.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-10T21:49:53+00:00"
-    },
-    {
-      "title": "More Than 6,000 Newfound Objects Are Cruising Through the Solar System",
-      "url": "https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-10T19:10:51+00:00"
     }
   ]
 }
