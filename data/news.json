@@ -1,12 +1,36 @@
 {
-  "updated_at": "2026-12-15T15:10:17.866912+00:00",
+  "updated_at": "2026-12-16T09:23:05.963592+00:00",
   "scheduled_date_kst": "2026-12-16",
   "items": [
+    {
+      "title": "The Universities Coming Out Ahead Under Trump",
+      "url": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-16T02:29:30+00:00"
+    },
+    {
+      "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+      "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-15T22:16:15+00:00"
+    },
+    {
+      "title": "Broadway’s ‘Galileo’ Musical Will Close After Brief Run",
+      "url": "https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-15T21:00:14+00:00"
+    },
+    {
+      "title": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
+      "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-15T19:43:55+00:00"
+    },
     {
       "title": "A.I. Discovers Possible Errors or Fraud in Hundreds of Science Papers",
       "url": "https://www.nytimes.com/2026/12/15/science/ai-science-fraud-errors.html",
       "source": "The New York Times · Science",
-      "published_at": "2026-12-15T10:03:14+00:00"
+      "published_at": "2026-12-15T17:06:08+00:00"
     },
     {
       "title": "How Bird Flu on a Utah Mink Farm Could Turn Into a Deadly ‘Experiment’",
@@ -25,30 +49,6 @@
       "url": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
       "source": "The New York Times · Science",
       "published_at": "2026-12-15T02:46:27+00:00"
-    },
-    {
-      "title": "The Universities Coming Out Ahead Under Trump",
-      "url": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-15T01:00:12+00:00"
-    },
-    {
-      "title": "Man Who Saved a Bird From Extinction Has Died",
-      "url": "https://www.nytimes.com/2026/12/14/science/david-wingate-dead.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-14T17:57:31+00:00"
-    },
-    {
-      "title": "Why Did We Evolve to Dream? Scientists Want to Know.",
-      "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-14T15:53:19+00:00"
-    },
-    {
-      "title": "Families of Detained Scholars in China Look to Trump",
-      "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-14T15:06:15+00:00"
     }
   ]
 }
