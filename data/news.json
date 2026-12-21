@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-19T23:38:16.955607+00:00",
-  "scheduled_date_kst": "2026-12-20",
+  "updated_at": "2026-12-21T00:00:07.747660+00:00",
+  "scheduled_date_kst": "2026-12-21",
   "items": [
+    {
+      "title": "Cancer Research Has Been Disrupted Under Trump",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-20T18:38:26+00:00"
+    },
+    {
+      "title": "Sex, Drugs, Rock ’n’ Roll and (Ugh!) Mosquitoes",
+      "url": "https://www.nytimes.com/2026/12/20/science/mosquitoes-sex-drugs-attraction.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-20T17:16:22+00:00"
+    },
+    {
+      "title": "10 Ways Science Is Under Siege",
+      "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-20T16:42:46+00:00"
+    },
     {
       "title": "Raccoons Got Rebranded as Cute Pets. Then One Killed a Baby.",
       "url": "https://www.nytimes.com/2026/12/19/science/raccoons-pet-baby-killed-genetics.html",
@@ -27,28 +45,10 @@
       "published_at": "2026-12-18T22:19:43+00:00"
     },
     {
-      "title": "9 Ways Science Is Under Siege",
-      "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-18T20:03:46+00:00"
-    },
-    {
       "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
       "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
       "source": "The New York Times · Science",
       "published_at": "2026-12-18T15:35:06+00:00"
-    },
-    {
-      "title": "Takeaways From The Times’s Investigation of Colossal Biosciences",
-      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-18T10:03:13+00:00"
-    },
-    {
-      "title": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
-      "url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-17T22:52:33+00:00"
     }
   ]
 }
