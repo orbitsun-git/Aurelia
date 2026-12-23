@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-22T02:28:03.049115+00:00",
-  "scheduled_date_kst": "2026-12-22",
+  "updated_at": "2026-12-23T00:51:32.288896+00:00",
+  "scheduled_date_kst": "2026-12-23",
   "items": [
+    {
+      "title": "SpaceX Completes First ‘Double Catch’ of Starship and Super Heavy Booster",
+      "url": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-22T20:41:27+00:00"
+    },
+    {
+      "title": "The 26 Coolest Scientific Achievements of 2026",
+      "url": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-22T20:09:39+00:00"
+    },
+    {
+      "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-22T16:21:33+00:00"
+    },
+    {
+      "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
+      "url": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-22T10:01:37+00:00"
+    },
     {
       "title": "The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?",
       "url": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
@@ -12,13 +36,7 @@
       "title": "One Way to Get a Climate Grant Back: Call It Something Else",
       "url": "https://www.nytimes.com/2026/12/21/climate/climate-grants-trump-administration-language.html",
       "source": "The New York Times · Science",
-      "published_at": "2026-12-21T23:20:42+00:00"
-    },
-    {
-      "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
-      "url": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-21T22:25:39+00:00"
+      "published_at": "2026-12-21T23:20:43+00:00"
     },
     {
       "title": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
@@ -31,24 +49,6 @@
       "url": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
       "source": "The New York Times · Science",
       "published_at": "2026-12-21T10:00:22+00:00"
-    },
-    {
-      "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-21T02:46:13+00:00"
-    },
-    {
-      "title": "Dr. Jay N. Cohn, Inventor of Only Race-Specific Drug to Be Approved, Has Died",
-      "url": "https://www.nytimes.com/2026/12/16/well/jay-n-cohn-dead.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-21T02:17:28+00:00"
-    },
-    {
-      "title": "Cancer Research Has Been Disrupted Under Trump",
-      "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-20T18:38:26+00:00"
     }
   ]
 }
