@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-25T00:56:13.840119+00:00",
-  "scheduled_date_kst": "2026-12-25",
+  "updated_at": "2026-12-26T00:43:34.013736+00:00",
+  "scheduled_date_kst": "2026-12-26",
   "items": [
+    {
+      "title": "George M. Whitesides Has Died. He Treated Chemistry as Creative Play.",
+      "url": "https://www.nytimes.com/2026/12/25/science/george-whitesides-dead.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-25T19:18:27+00:00"
+    },
+    {
+      "title": "Russell Targ, Laser Scientist and Paranormal Sleuth, Has Died",
+      "url": "https://www.nytimes.com/2026/12/25/us/russell-targ-dead.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-25T10:00:25+00:00"
+    },
     {
       "title": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
       "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
@@ -24,7 +36,7 @@
       "title": "The 26 Coolest Scientific Achievements of 2026",
       "url": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
       "source": "The New York Times · Science",
-      "published_at": "2026-12-23T15:01:55+00:00"
+      "published_at": "2026-12-23T15:01:56+00:00"
     },
     {
       "title": "At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future",
@@ -37,18 +49,6 @@
       "url": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html",
       "source": "The New York Times · Science",
       "published_at": "2026-12-22T20:41:27+00:00"
-    },
-    {
-      "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
-      "url": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-22T16:21:34+00:00"
-    },
-    {
-      "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
-      "url": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-22T10:01:37+00:00"
     }
   ]
 }
