@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-30T01:43:34.948663+00:00",
-  "scheduled_date_kst": "2026-12-30",
+  "updated_at": "2026-12-31T01:24:46.156338+00:00",
+  "scheduled_date_kst": "2026-12-31",
   "items": [
+    {
+      "title": "A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market",
+      "url": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-30T20:33:21+00:00"
+    },
+    {
+      "title": "Searching for Meaning in a ‘Biological Age Test’",
+      "url": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-30T15:00:06+00:00"
+    },
     {
       "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
       "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
@@ -12,7 +24,7 @@
       "title": "Dirtier Air, Dirtier Water",
       "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
       "source": "The New York Times · Science",
-      "published_at": "2026-12-29T19:53:48+00:00"
+      "published_at": "2026-12-29T19:53:49+00:00"
     },
     {
       "title": "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research",
@@ -36,19 +48,7 @@
       "title": "Alain Carpentier Has Died. His Surgical Innovations Saved Millions.",
       "url": "https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html",
       "source": "The New York Times · Science",
-      "published_at": "2026-12-28T21:54:26+00:00"
-    },
-    {
-      "title": "The Trump E.P.A.’s Most Significant Rollbacks in 2026",
-      "url": "https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-28T13:19:15+00:00"
-    },
-    {
-      "title": "Queensland Pitch Drop Experiment Reaches Its 100th Anniversary",
-      "url": "https://www.nytimes.com/2026/12/28/science/queensland-pitch-drop-100-anniversary.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-28T10:00:54+00:00"
+      "published_at": "2026-12-28T21:54:27+00:00"
     }
   ]
 }
