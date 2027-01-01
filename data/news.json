@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-31T01:24:46.156338+00:00",
-  "scheduled_date_kst": "2026-12-31",
+  "updated_at": "2027-01-01T01:43:53.955903+00:00",
+  "scheduled_date_kst": "2027-01-01",
   "items": [
+    {
+      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+      "source": "The New York Times · Science",
+      "published_at": "2027-01-01T01:39:05+00:00"
+    },
+    {
+      "title": "‘An Imaginary Future Where I Am Not’: A.L.S. Strikes a Young Mother",
+      "url": "https://www.nytimes.com/2026/12/31/well/an-imaginary-future-where-i-am-not-als-strikes-a-young-mother.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-31T15:09:02+00:00"
+    },
+    {
+      "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
+      "url": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-31T10:01:45+00:00"
+    },
+    {
+      "title": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
+      "url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
+      "source": "The New York Times · Science",
+      "published_at": "2026-12-31T10:01:21+00:00"
+    },
     {
       "title": "A Heater Hanging in Your Window? Plug-in Heat Pumps Hit the Market",
       "url": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html",
@@ -25,30 +49,6 @@
       "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
       "source": "The New York Times · Science",
       "published_at": "2026-12-29T19:53:49+00:00"
-    },
-    {
-      "title": "Cyberattack on Publisher of the Journal Nature Stymies Scientific Research",
-      "url": "https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-29T16:04:05+00:00"
-    },
-    {
-      "title": "Human Mentorship Brought Her to Math. What Will A.I. Mean for Her Future?",
-      "url": "https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-29T15:00:07+00:00"
-    },
-    {
-      "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-      "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-29T13:35:23+00:00"
-    },
-    {
-      "title": "Alain Carpentier Has Died. His Surgical Innovations Saved Millions.",
-      "url": "https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-28T21:54:27+00:00"
     }
   ]
 }
