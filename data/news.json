@@ -1,12 +1,30 @@
 {
-  "updated_at": "2027-01-01T01:43:53.955903+00:00",
-  "scheduled_date_kst": "2027-01-01",
+  "updated_at": "2027-01-02T01:45:07.535194+00:00",
+  "scheduled_date_kst": "2027-01-02",
   "items": [
+    {
+      "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+      "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+      "source": "The New York Times · Science",
+      "published_at": "2027-01-01T22:47:56+00:00"
+    },
     {
       "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
       "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
       "source": "The New York Times · Science",
-      "published_at": "2027-01-01T01:39:05+00:00"
+      "published_at": "2027-01-01T15:16:44+00:00"
+    },
+    {
+      "title": "It’s the End of the World as We Know It, Again",
+      "url": "https://www.nytimes.com/2027/01/01/science/doomsday-ai.html",
+      "source": "The New York Times · Science",
+      "published_at": "2027-01-01T10:01:48+00:00"
+    },
+    {
+      "title": "Applying for Disaster Aid Will Be Easier in 2027",
+      "url": "https://www.nytimes.com/2027/01/01/climate/disaster-aid-applications-fema.html",
+      "source": "The New York Times · Science",
+      "published_at": "2027-01-01T10:01:21+00:00"
     },
     {
       "title": "‘An Imaginary Future Where I Am Not’: A.L.S. Strikes a Young Mother",
@@ -31,24 +49,6 @@
       "url": "https://www.nytimes.com/2026/12/30/climate/heat-pumps-nyc-window.html",
       "source": "The New York Times · Science",
       "published_at": "2026-12-30T20:33:21+00:00"
-    },
-    {
-      "title": "Searching for Meaning in a ‘Biological Age Test’",
-      "url": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-30T15:00:06+00:00"
-    },
-    {
-      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-29T22:24:29+00:00"
-    },
-    {
-      "title": "Dirtier Air, Dirtier Water",
-      "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
-      "source": "The New York Times · Science",
-      "published_at": "2026-12-29T19:53:49+00:00"
     }
   ]
 }
